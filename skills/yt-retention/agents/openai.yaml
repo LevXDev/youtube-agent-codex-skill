@@ -1,0 +1,8 @@
+interface:
+  display_name: "YouTube Retention Audit"
+  short_description: "Find hook leaks, cliffs, and slides in retention CSVs"
+  brand_color: "#FF0033"
+  default_prompt: "Use $yt-retention to analyze my YouTube Studio retention CSV and find the main leak."
+
+policy:
+  allow_implicit_invocation: true

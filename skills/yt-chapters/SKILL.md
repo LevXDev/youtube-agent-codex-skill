@@ -8,8 +8,10 @@ description: >-
 
 # yt-chapters
 
+Run the bundled `chapters.py` script in this skill's directory (use `python` on Windows or `python3` on macOS/Linux):
+
 ```bash
-python3 chapters.py transcript.srt --target 8
+python "<skill_dir>/chapters.py" transcript.srt --target 8
 ```
 
 ## The rules, which are not optional

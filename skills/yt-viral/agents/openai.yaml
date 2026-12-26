@@ -1,0 +1,8 @@
+interface:
+  display_name: "YouTube Viral Outliers"
+  short_description: "Find niche outlier videos ranked over channel median"
+  brand_color: "#FF0033"
+  default_prompt: "Use $yt-viral to rank outlier videos in my niche and identify their title formulas."
+
+policy:
+  allow_implicit_invocation: true

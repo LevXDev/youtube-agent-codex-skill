@@ -12,8 +12,10 @@ description: >-
 Raw view counts rank channel size, not ideas. This ranks by **multiple over each channel's own
 median**, which is the only version of the question that is about the video.
 
+Run the bundled `swipe.py` script in this skill's directory (use `python` on Windows or `python3` on macOS/Linux):
+
 ```bash
-python3 swipe.py collected.json --min 2.0
+python "<skill_dir>/swipe.py" collected.json --min 2.0
 ```
 
 ## Collecting the input

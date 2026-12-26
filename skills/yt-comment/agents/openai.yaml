@@ -1,0 +1,8 @@
+interface:
+  display_name: "YouTube Comment Replies"
+  short_description: "Triage YouTube comments and draft replies in your voice"
+  brand_color: "#FF0033"
+  default_prompt: "Use $yt-comment to triage these YouTube comments, draft replies, and pick one to pin."
+
+policy:
+  allow_implicit_invocation: true

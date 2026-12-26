@@ -11,9 +11,11 @@ description: >-
 
 An edit decision list from a timestamped transcript. It prints the cuts. You apply them.
 
+Run the bundled `deadair.py` script in this skill's directory (use `python` on Windows or `python3` on macOS/Linux):
+
 ```bash
-python3 deadair.py transcript.srt              # srt, vtt or whisper json
-python3 deadair.py transcript.srt --floor 0.35 --json
+python "<skill_dir>/deadair.py" transcript.srt              # srt, vtt or whisper json
+python "<skill_dir>/deadair.py" transcript.srt --floor 0.35 --json
 ```
 
 No transcript yet? Ask for one, or produce one first - `whisper`, `faster-whisper`, or the caption

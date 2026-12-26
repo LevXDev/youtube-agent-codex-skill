@@ -1,0 +1,8 @@
+interface:
+  display_name: "YouTube Edit Cut List"
+  short_description: "Build a timecoded cut list from a video transcript"
+  brand_color: "#FF0033"
+  default_prompt: "Use $yt-edit to turn this transcript into a dead-air, filler, and retake cut list."
+
+policy:
+  allow_implicit_invocation: true

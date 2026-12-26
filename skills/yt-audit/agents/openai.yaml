@@ -1,0 +1,8 @@
+interface:
+  display_name: "YouTube Channel Audit"
+  short_description: "Audit a YouTube channel and pinpoint the one top fix"
+  brand_color: "#FF0033"
+  default_prompt: "Use $yt-audit to audit my YouTube channel and tell me the single biggest fix to make."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,8 @@
+interface:
+  display_name: "YouTube Title & Thumbnail"
+  short_description: "Write and lint YouTube title and thumbnail pairings"
+  brand_color: "#FF0033"
+  default_prompt: "Use $yt-package to generate 10 linted title and thumbnail pairings for my video."
+
+policy:
+  allow_implicit_invocation: true

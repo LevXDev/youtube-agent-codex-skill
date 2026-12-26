@@ -1,0 +1,8 @@
+interface:
+  display_name: "YouTube Chapters"
+  short_description: "Generate YouTube-valid chapter timestamps from transcripts"
+  brand_color: "#FF0033"
+  default_prompt: "Use $yt-chapters to generate validated YouTube chapter timestamps from my transcript."
+
+policy:
+  allow_implicit_invocation: true

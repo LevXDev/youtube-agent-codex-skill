@@ -1,0 +1,8 @@
+interface:
+  display_name: "YouTube Script & Hooks"
+  short_description: "Write scored YouTube hooks and beat-by-beat scripts"
+  brand_color: "#FF0033"
+  default_prompt: "Use $yt-script to write 5 scored hooks and a full spoken script for my video idea."
+
+policy:
+  allow_implicit_invocation: true

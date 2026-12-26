@@ -1,0 +1,8 @@
+interface:
+  display_name: "YouTube SEO & Description"
+  short_description: "Write search-focused descriptions, tags, and target queries"
+  brand_color: "#FF0033"
+  default_prompt: "Use $yt-seo to write a search-ready YouTube description, tags, and top target queries."
+
+policy:
+  allow_implicit_invocation: true
