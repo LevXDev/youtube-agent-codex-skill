@@ -8,11 +8,15 @@ Eleven native **OpenAI Codex** skills that run a YouTube channel end-to-end — 
 
 ### Windows (PowerShell)
 ```powershell
+git clone https://github.com/LevXDev/youtube-agent-codex-skill.git
+cd youtube-agent-codex-skill
 .\install.ps1
 ```
 
 ### macOS / Linux
 ```bash
+git clone https://github.com/LevXDev/youtube-agent-codex-skill.git
+cd youtube-agent-codex-skill
 bash ./install.sh
 ```
 
